@@ -720,7 +720,7 @@ function ActiveListingsPage() {
             <ListingCondoButtons includeConcept={false} links={privateListingLinks} />
           </div>
         </article>
-        <article className="surface-card listing-division-card">
+        <article className="surface-card listing-division-card rental-listing-card">
           <div className="listing-card-image"><img src="/manus-storage/public/pasted_file_QNfYyj_CapturadeTela(1410)_435ca925.png" alt="Imóveis particulares para locação" /></div>
           <div className="listing-card-body">
             <h2>Unidades particulares (Locação)</h2>
