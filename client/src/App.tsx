@@ -712,7 +712,7 @@ function ActiveListingsPage() {
     <div className="content-stack">
       <section className="intro-banner listings-intro"><div className="intro-icon"><Home size={25} /></div><div><p className="section-kicker">Links das unidades</p><h2>Anúncios ativos</h2><p>Encontre os links públicos organizados por origem: unidades particulares e imóveis do permutante ou da construtora.</p></div></section>
       <div className="listing-divisions">
-        <article className="surface-card listing-division-card">
+        <article className="surface-card listing-division-card private-sale-listing-card">
           <div className="listing-card-image"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663932519065/ZbxpVmBQlfCWnGnY.png" alt="Imóveis de unidades particulares" /></div>
           <div className="listing-card-body">
             <h2>Unidades particulares (Venda)</h2>
@@ -728,7 +728,7 @@ function ActiveListingsPage() {
             <ListingCondoButtons includeConcept={false} links={rentalListingLinks} />
           </div>
         </article>
-        <article className="surface-card listing-division-card">
+        <article className="surface-card listing-division-card developer-listing-card">
           <div className="listing-card-image"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663932519065/iobyUzlQKRftYHCw.png" alt="Imóveis do permutante e da construtora" /></div>
           <div className="listing-card-body">
             <h2>Unidades Permutante / Construtora (Venda)</h2>
