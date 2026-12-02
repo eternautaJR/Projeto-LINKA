@@ -725,7 +725,7 @@ function ActiveListingsPage() {
           </div>
         </article>
         <article className="surface-card listing-division-card rental-listing-card">
-          <div className="listing-card-image"><img src="/manus-storage/public/pasted_file_QNfYyj_CapturadeTela(1410)_435ca925.png" alt="Imóveis particulares para locação" /></div>
+          <div className="listing-card-image"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663932519065/NHFfitMgDzDjCydY.png" alt="Imóveis particulares para locação" /></div>
           <div className="listing-card-body">
             <h2>Unidades particulares (Locação)</h2>
             <p>Confira as oportunidades de imóveis particulares para locação em Latitud, Orygem e Mudrá.</p>
