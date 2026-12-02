@@ -700,7 +700,11 @@ const developerListingLinks: Partial<Record<ListingCondoName, string>> = {
   "Orygem": "https://bluedoorlancamentos.com.br/comprar/imoveis/rio-de-janeiro-rj?condos%5B0%5D=a79bae05-a74c-4f2b-a4a0-5ba5a70e1d67&sort=-created_at%2Cid&offset=1&limit=21&typeArea=total_area&floorComparision=equals",
   "Concept": "https://bluedoorlancamentos.com.br/comprar/imoveis/rio-de-janeiro-rj?condos%5B0%5D=b40e5888-cf4c-4ebb-91ff-fd58d6c15687&sort=-created_at%2Cid&offset=1&limit=21&typeArea=total_area&floorComparision=equals",
 };
-const rentalListingLinks: Partial<Record<ListingCondoName, string>> = {};
+const rentalListingLinks: Partial<Record<ListingCondoName, string>> = {
+  "Latitud": "https://bluedoorimoveis.com.br/comprar-alugar/imoveis?condos%5B0%5D=48fb7db3-9e39-44c2-a60d-14b69d15b57c&sort=-updated_at%2Cid&offset=1&limit=21&typeArea=total_area&floorComparision=equals",
+  "Orygem": "https://bluedoorimoveis.com.br/comprar-alugar/imoveis?condos%5B0%5D=bd55c5b6-0611-4705-a8b1-9fb0c930c7b8&sort=-updated_at%2Cid&offset=1&limit=21&typeArea=total_area&floorComparision=equals",
+  "Mudrá": "https://bluedoorimoveis.com.br/comprar-alugar/imoveis?condos%5B0%5D=da84efe7-093f-4660-9f72-39abaac5c1fe&sort=-updated_at%2Cid&offset=1&limit=21&typeArea=total_area&floorComparision=equals",
+};
 
 function ListingCondoButtons({ includeConcept = true, exclude = [], links = {} }: { includeConcept?: boolean; exclude?: ListingCondoName[]; links?: Partial<Record<ListingCondoName, string>> }) {
   const condoNames = (includeConcept ? listingCondoNames : listingCondoNames.filter((condo) => condo !== "Concept")).filter((condo) => !exclude.includes(condo));
