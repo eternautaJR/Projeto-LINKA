@@ -700,6 +700,7 @@ const developerListingLinks: Partial<Record<ListingCondoName, string>> = {
   "Orygem": "https://bluedoorlancamentos.com.br/comprar/imoveis/rio-de-janeiro-rj?condos%5B0%5D=a79bae05-a74c-4f2b-a4a0-5ba5a70e1d67&sort=-created_at%2Cid&offset=1&limit=21&typeArea=total_area&floorComparision=equals",
   "Concept": "https://bluedoorlancamentos.com.br/comprar/imoveis/rio-de-janeiro-rj?condos%5B0%5D=b40e5888-cf4c-4ebb-91ff-fd58d6c15687&sort=-created_at%2Cid&offset=1&limit=21&typeArea=total_area&floorComparision=equals",
 };
+const rentalListingLinks: Partial<Record<ListingCondoName, string>> = {};
 
 function ListingCondoButtons({ includeConcept = true, exclude = [], links = {} }: { includeConcept?: boolean; exclude?: ListingCondoName[]; links?: Partial<Record<ListingCondoName, string>> }) {
   const condoNames = (includeConcept ? listingCondoNames : listingCondoNames.filter((condo) => condo !== "Concept")).filter((condo) => !exclude.includes(condo));
@@ -714,15 +715,23 @@ function ActiveListingsPage() {
         <article className="surface-card listing-division-card">
           <div className="listing-card-image"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663932519065/ZbxpVmBQlfCWnGnY.png" alt="Imóveis de unidades particulares" /></div>
           <div className="listing-card-body">
-            <h2>Unidades particulares</h2>
+            <h2>Unidades particulares (Venda)</h2>
             <p>Confira as oportunidades de imóveis particulares disponíveis no catálogo da Bluedoor Imóveis.</p>
             <ListingCondoButtons includeConcept={false} links={privateListingLinks} />
           </div>
         </article>
         <article className="surface-card listing-division-card">
+          <div className="listing-card-image"><img src="/manus-storage/public/pasted_file_QNfYyj_CapturadeTela(1410)_435ca925.png" alt="Imóveis particulares para locação" /></div>
+          <div className="listing-card-body">
+            <h2>Unidades particulares (Locação)</h2>
+            <p>Confira as oportunidades de imóveis particulares para locação em Latitud, Orygem e Mudrá.</p>
+            <ListingCondoButtons includeConcept={false} links={rentalListingLinks} />
+          </div>
+        </article>
+        <article className="surface-card listing-division-card">
           <div className="listing-card-image"><img src="https://files.manuscdn.com/user_upload_by_module/session_file/310519663932519065/iobyUzlQKRftYHCw.png" alt="Imóveis do permutante e da construtora" /></div>
           <div className="listing-card-body">
-            <h2>Unidades Permutante / Construtora</h2>
+            <h2>Unidades Permutante / Construtora (Venda)</h2>
             <p>Confira os imóveis disponíveis para compra no catálogo público de lançamentos da Bluedoor.</p>
             <ListingCondoButtons exclude={["Mudrá"]} links={developerListingLinks} />
           </div>
